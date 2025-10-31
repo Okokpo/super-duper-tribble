@@ -1,0 +1,16 @@
+-- 🧠 Auto Detect Game ID + Load Corresponding Script
+
+local gameID = game.PlaceId
+
+if gameID == 88278197066364 then
+    -- NEW Strongman Ultra
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/Okokpo/Znama/refs/heads/main/BACONROBLOXBYSCRIP"))()
+
+elseif gameID == 3351674303 then
+    -- Another Game
+    loadstring(game:HttpGet("https://protected-roblox-scripts.onrender.com/3781fb78aec004049d23310200393abd"))()
+
+else
+    -- No matching game found
+    warn("❌ No matching script found for this game ID: " .. tostring(gameID))
+end
